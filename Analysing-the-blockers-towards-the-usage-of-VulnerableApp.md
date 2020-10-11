@@ -6,3 +6,4 @@ As in VulnerableApp we want to promote the writing of vulnerabilities before wri
 ### Next Steps:
 ***
 
+All the tasks from the above brainstorming needs to be added to issues list with Label `Promotion`
