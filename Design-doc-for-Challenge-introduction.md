@@ -177,9 +177,9 @@ This is the new layer for Challenge Mode:
 
 ### Notes on the contract
 
-- `challenge` is optional.
+- `challengeCards` is optional.
 - `payload` is optional.
-- The UI must fall back to legacy rendering when `challenge` is not present.
+- The UI must fall back to legacy rendering when `challengeCards` is not present.
 - A single payload may be associated with multiple hint cards.
 - Hint cards are a UI grouping mechanism, not necessarily a security boundary.
 
