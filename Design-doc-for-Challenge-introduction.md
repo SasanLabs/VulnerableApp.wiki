@@ -123,10 +123,12 @@ This is the new layer for Challenge Mode:
   "id": "AuthenticationVulnerability",
   "description": "...",
   "vulnerabilityTypes": [],
+
   "levels": [
     {
       "levelIdentifier": "LEVEL_1",
       "variant": "UNSECURE",
+
       "resourceInformation": {
         "htmlResource": {
           "resourceType": "HTML",
@@ -146,27 +148,28 @@ This is the new layer for Challenge Mode:
           }
         ]
       },
-      "challenge": {
-        "challengeText": "Bypass the authentication mechanism and gain access to the admin panel.",
-        "hintCards": [
-          {
-            "hints": [
-              "Look at how the username is validated.",
-              "Check what happens when authentication fails."
-            ]
-          },
-          {
-            "hints": [
-              "The query might be constructed dynamically.",
-              "Think about SQL operator precedence."
-            ]
+
+      "challengeCards": [
+        {
+          "challengeText": "Bypass the authentication mechanism and gain access to the admin panel.",
+
+          "hints": [
+            {
+              "order": 1,
+              "text": "Look at how the username is validated."
+            },
+            {
+              "order": 2,
+              "text": "Check what happens when authentication fails."
+            }
+          ],
+
+          "payload": {
+            "description": "Final exploit payload to bypass login.",
+            "value": "' OR 1=1 --"
           }
-        ],
-        "payload": {
-          "description": "Final exploit payload to bypass login.",
-          "value": "' OR 1=1 --"
         }
-      }
+      ]
     }
   ]
 }
